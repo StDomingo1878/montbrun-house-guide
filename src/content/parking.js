@@ -1,4 +1,21 @@
 export const parkingContent = [
+
+    {
+    icon: "🅿️",
+    title: "Bezier",
+    text: `
+**Recommended parking:** Parking Ctre Cial POLYGONE
+
+Description to follow
+`,
+  actions: [
+    {
+      label: "📍 Navigate",
+      url: "https://maps.app.goo.gl/xbAL2qUtgHxrPBXW6"
+    }
+  ]
+  
+  },
   {
     icon: "🅿️",
     title: "Carcassonne",

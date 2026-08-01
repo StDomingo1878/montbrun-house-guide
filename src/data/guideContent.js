@@ -19,6 +19,7 @@ import { walkingContent } from "../content/walking";
 import { favouritePlacesContent } from "../content/favouritePlaces";
 import { moreRestaurantsContent } from "../content/moreRestaurants";
 import { parkingContent } from "../content/parking";
+import { homeHubContent } from "../content/homeHub";
 export const sectionGroups = [
   {
     id: "your-stay",
@@ -213,7 +214,7 @@ exploreMore: {
         subtitle: "A simple checklist before heading home",
         image: "images/before.jpg",
         items: beforeLeaveContent
-},
+      },
     ],
   },
   {
@@ -223,7 +224,22 @@ exploreMore: {
     subtitle: "Emergency contacts and practical help.",
     sections: [
       { 
-        id: "emergencies", icon: "☎️", title: "Emergencies", subtitle: "Emergency services, medical assistance, house contacts and utilities",   image: "images/wine.jpg", items: emergenciesContent },
+        id: "emergencies", 
+        icon: "☎️", 
+        title: "Emergencies", 
+        subtitle: "Emergency services, medical assistance, house contacts and utilities",   
+        image: "images/wine.jpg", 
+        items: emergenciesContent
+      },
+      {
+      id: "home-hub",
+      icon: "🏠",
+      title: "Home Hub",
+      subtitle: "Owner information",
+      protected: true,
+      image: "images/homehub.jpg",
+      items: homeHubContent,
+      },
     ],
   },
 ];

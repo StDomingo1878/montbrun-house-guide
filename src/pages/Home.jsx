@@ -21,6 +21,10 @@ function getSectionFromHash() {
 function Home() {
   const [activeSection, setActiveSection] = useState(getSectionFromHash);
   const [installPrompt, setInstallPrompt] = useState(null);
+  const [showPinDialog, setShowPinDialog] = useState(false);
+const [pendingSection, setPendingSection] = useState(null);
+const [enteredPin, setEnteredPin] = useState("");
+const OWNER_PIN = "1878";
 
 const activeSectionIndex = activeSection
   ? sequenceSections.findIndex(
@@ -33,21 +37,50 @@ const nextSection =
   activeSectionIndex < sequenceSections.length - 1
     ? sequenceSections[activeSectionIndex + 1]
     : null;
+const openSection = (section) => {
 
-  const openSection = (section) => {
-    setActiveSection(section);
+  if (section.protected) {
+    setPendingSection(section);
+    setEnteredPin("");
+    setShowPinDialog(true);
+    return;
+  }
 
-    window.history.pushState(
-      { sectionId: section.id },
-      "",
-      `#${section.id}`
-    );
+  setActiveSection(section);
 
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-  };
+  window.history.pushState(
+    { sectionId: section.id },
+    "",
+    `#${section.id}`
+  );
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+};
+const unlockSection = () => {
+
+  if (enteredPin !== OWNER_PIN) {
+    alert("Incorrect PIN");
+    return;
+  }
+
+  setShowPinDialog(false);
+
+  setActiveSection(pendingSection);
+
+  window.history.pushState(
+    { sectionId: pendingSection.id },
+    "",
+    `#${pendingSection.id}`
+  );
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+};
 
   const goHome = () => {
     setActiveSection(null);
@@ -284,6 +317,7 @@ const nextSection =
           </section>
         )}
         </section>
+        
       </main>
     );
   }
@@ -323,37 +357,80 @@ const nextSection =
         </button>
       )}
 
-      {sectionGroups.map((group) => (
-        <section
-          className="home-group"
-          key={group.id}
-        >
-          <div className="group-header">
-            <div className="group-icon">
-              {group.icon}
+ {sectionGroups.map((group) => (
+  <section
+    className="home-group"
+    key={group.id}
+  >
+    <div className="group-header">
+      <div className="group-icon">
+        {group.icon}
+      </div>
+
+      <div>
+        <h2>{group.title}</h2>
+        <p>{group.subtitle}</p>
+      </div>
+    </div>
+
+    <div className="home-grid">
+      {group.sections
+        .filter((section) => section.showOnHome !== false)
+        .map((section) => (
+          <HomeCard
+            key={section.id}
+            icon={section.icon}
+            title={section.title}
+            subtitle={section.subtitle}
+            onClick={() => openSection(section)}
+          />
+        ))}
+    </div>
+  </section>
+))}
+
+      {showPinDialog && (
+        <div className="pin-overlay">
+          <div className="pin-dialog">
+
+            <h2>🏠 Home Hub</h2>
+
+            <p>
+              This section contains information intended for the owners of the house.
+            </p>
+
+            <input
+              type="password"
+              placeholder="Enter PIN"
+              value={enteredPin}
+              onChange={(e) => setEnteredPin(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  unlockSection();
+                }
+              }}
+              autoFocus
+            />
+
+            <div className="pin-buttons">
+              <button
+                className="pin-cancel"
+                onClick={() => setShowPinDialog(false)}
+              >
+                Cancel
+              </button>
+
+              <button
+                className="pin-unlock"
+                onClick={unlockSection}
+              >
+                Unlock
+              </button>
             </div>
 
-            <div>
-              <h2>{group.title}</h2>
-              <p>{group.subtitle}</p>
-            </div>
           </div>
-
-  <div className="home-grid">
-  {group.sections
-    .filter((section) => section.showOnHome !== false)
-    .map((section) => (
-      <HomeCard
-        key={section.id}
-        icon={section.icon}
-        title={section.title}
-        subtitle={section.subtitle}
-        onClick={() => openSection(section)}
-      />
-    ))}
-</div>
-        </section>
-      ))}
+        </div>
+      )}
     </main>
   );
 }

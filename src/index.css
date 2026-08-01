@@ -131,10 +131,11 @@ button {
   .home-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
+/*
   .home-card:last-child {
     grid-column: span 2;
   }
+    */
 }
 .section-page {
   min-height: 100vh;
@@ -798,4 +799,73 @@ a:focus-visible {
   .section-footer {
     grid-template-columns: 1fr;
   }
+}
+.pin-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 999;
+}
+
+.pin-dialog {
+  width: min(420px, calc(100% - 32px));
+
+  background: #f8f4ed;
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+
+  text-align: center;
+}
+
+.pin-dialog h2 {
+  margin-top: 0;
+}
+
+.pin-dialog p {
+  color: #666;
+  line-height: 1.5;
+}
+
+.pin-dialog input {
+  width: 100%;
+
+  margin: 18px 0 24px;
+
+  padding: 14px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ccc;
+
+  font-size: 1rem;
+}
+
+.pin-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.pin-buttons button {
+  flex: 1;
+}
+
+.pin-cancel {
+  background: white;
+  color: #243025;
+  border: 1px solid #ccc;
+}
+
+.pin-unlock {
+  background: #6b7a4d;
+  color: white;
+  border: none;
 }

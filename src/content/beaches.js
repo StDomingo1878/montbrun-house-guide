@@ -29,7 +29,7 @@ If you're visiting in peak season, arriving before around **10:30am** usually ma
     text: `
 **Approx. 45 minutes**
 
-A huge sandy beach, plenty of parking, a picturesque harbour, cafés, restaurants and a lovely atmosphere.
+A huge sandy beach, plenty of parking. There is a picturesque harbour (10 mins drive from beach) with cafés, restaurants, shops, and a lovely atmosphere.
 
 It's easy to spend an entire day here without running out of things to do.
 
@@ -37,9 +37,9 @@ It's easy to spend an entire day here without running out of things to do.
 
 - Wide sandy beach
 - Plenty of parking
-- Harbour and marina
-- Lots of cafés and restaurants
+- Harbour and marina nearby with cafés and restaurants
 - Great atmosphere
+- Waves can be quite big
 `
   },
 

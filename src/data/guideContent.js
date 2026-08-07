@@ -124,7 +124,7 @@ export const sectionGroups = [
   image: "images/rest.jpg",
 
 exploreMore: {
-  enabled: false,
+  enabled: true,
   sectionId: "more-restaurants",
   title: "Explore More",
   description: "Discover more restaurants in the area",
@@ -137,7 +137,7 @@ exploreMore: {
   id: "more-restaurants",
   icon: "🍴",
   title: "More Restaurants",
-  subtitle: "More places to eat across the local area **COMING SOON**",
+  subtitle: "More places to eat across the local area **MORE COMING SOON**",
   image: "images/rest.jpg",
   showOnHome: false,
   includeInSequence: false,

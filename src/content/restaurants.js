@@ -81,7 +81,11 @@ The ratatouille galette is excellent, and a bolée of cider always goes down wel
   icon: "🥞",
   title: "Carcassonne Crepes",
   text: `
-Or if you are in Carcassonne then you can also get a similar style gluten free Galettes from here.
+Or if you are in Carcassonne then you can also get a similar style gluten free Galettes from here. Good quick service, big portions, great for kids
+
+**Bertie's Tip**
+
+Bertie's favourite meal of the trip.
 `,
   actions: [
     {
@@ -133,7 +137,22 @@ Overlooking Meze harbour, we had a good meal here. The lunchtime special was ver
 Coming soon.
 `
   },
+  {
+    icon: "☕",
+    title: "For Tea (in Narbonne)",
+    text: `
+**Bobarista Gourmet**
 
+A few minutes walk from the old town. Lovely spot for a tea, smoothie, bubble tea, cakes. Has gluten free and vegan options.
+`
+,
+  actions: [
+    {
+      label: "📍 Navigate to Bobarista",
+      url: "https://maps.app.goo.gl/WcQ2qqNpQ6GZG6hk9"
+    }
+  ]
+  },
   {
     icon: "☕",
     title: "For Coffee",

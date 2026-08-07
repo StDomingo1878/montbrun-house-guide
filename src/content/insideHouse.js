@@ -104,6 +104,8 @@ The cleaning products are stored under the kitchen sink:
 - **Left-hand side:** Kitchen products
 
 Everything else is stored in the garage.
+
+Note: It's easy to clean the Shark mop immediately after cooling (as per video). If it's left for a period of time it is much more difficult to clean.
 `,
     video: "/videos/Shark-Video.mp4"
   },

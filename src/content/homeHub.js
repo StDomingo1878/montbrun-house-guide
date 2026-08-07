@@ -67,7 +67,7 @@ Kate, Jon, Carole & Colin
 
 ---
 
-**??–?? October**
+**16–20 October**
 
 Kate and Jon
 
@@ -81,14 +81,15 @@ Kate and Jon
 
 ---
 
-### May
+### June
 
 ---
 
-**??–?? May**
+**2–9 June (TBC)**
 Kate, Jon, Lal and Braden
 
-• First friends trip
+- First friends trip
+- 2 June - Les Grands Buffet
 
 ---
 
@@ -105,8 +106,8 @@ Examples:
 
 - Gardener visits
 - Pool maintenance
-- Appliance servicing
 - Jobs for the next visit
+- new video for tumble dryer water
 `,
   },
 ];

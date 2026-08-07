@@ -25,7 +25,7 @@ These are the markets we'd start with if you're staying locally.
       image: "/images/leshalles1.jpeg",
   imageAlt: "The covered market at Les Halles in Narbonne",
   text: `
-If you only visit one market during your stay, we'd recommend **Narbonne**, especially the covered market, **Les Halles**.
+If you only visit one market during your stay, we'd recommend **Narbonne**, especially the covered market, **Les Halles**. Avoid Monday's as it's only partially open.
 
 Inside you'll find butchers, fishmongers, cheesemongers, bakers, wine merchants and delicatessens, while outside the surrounding streets are often filled with additional market stalls.
 

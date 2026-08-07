@@ -21,8 +21,6 @@ A car is essential as public transport is limited in this part of France and hav
 
 If you're flying into Carcassonne or Toulouse, you'll find plenty of car hire companies at both airports, although car hire tends to be slightly more expensive at Carcassonne, whereas Toulouse has more options and is usually cheaper.
 
-Depending on insurance arrangements, you may be able to use our Opel Crossland Automatic during your stay. If this has been agreed beforehand, we'll let you know everything you need before you travel.
-
 `
   },
 

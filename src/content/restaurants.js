@@ -81,7 +81,7 @@ The ratatouille galette is excellent, and a bolée of cider always goes down wel
   icon: "🥞",
   title: "Carcassonne Crepes",
   text: `
-Or if you are in Carcassonne then you can also get a similar style gluten free Galettes from here. Good quick service, big portions, great for kids
+Or if you are in Carcassonne then you can also get a similar style gluten free Galettes from here (as well as a wide range of other dishes). Good quick service, big portions, great for kids
 
 **Bertie's Tip**
 

@@ -15,39 +15,65 @@ Over time we'll build this into a complete owner's guide covering maintenance, b
     icon: "📅",
     title: "House Calendar",
     text: `
-### 2026
+### 2027
 
 ---
 
+### January
+
+---
+
+**23–30 January**
+
+Jon and Isaac
+
+• Poss garage work
+
+---
+
+### March
+
+---
+
+**13–20 March**
+
+Jon and Braden
+
+• Poss garage work
+
+**26 Mar–11 April**
+
+Kate, Jon and Kayla
+
+---
+
+### May
+
+---
+
+**25 May–3 June**
+
+Jon, Kate, Braden, Lal
+
+• 2 June - Les Grands Buffet
+
+---
 ### July
 
 ---
 
-**10–14 July**
+**3-18 July**
 
-Sue and Abbie
-
----
-
-**29 July to 5 August**
-
-Kate, Kayla and Bertie
+Jon, Kate, Olly
 
 ---
 ### August
 
 ---
 
-K, K, B - see above
+**4-20 August**
 
-
----
-
-**8 – 15 August**
-
-Hazel, Sho and Kids
-
-• Khan family holiday
+Kate, Jon, Kayla
 
 ---
 
@@ -55,11 +81,9 @@ Hazel, Sho and Kids
 
 ---
 
-**08–16 September**
+**8–15 September**
 
 Kate, Jon, Carole & Colin
-
-• First trip for Mum and Dad
 
 ---
 
@@ -67,29 +91,13 @@ Kate, Jon, Carole & Colin
 
 ---
 
-**16–20 October**
+**23-27 October**
 
 Kate and Jon
 
 • End of season visit
 
 • Winter preparation
-
----
-
-### 2026
-
----
-
-### June
-
----
-
-**2–9 June (TBC)**
-Kate, Jon, Lal and Braden
-
-- First friends trip
-- 2 June - Les Grands Buffet
 
 ---
 

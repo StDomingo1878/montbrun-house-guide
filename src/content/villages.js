@@ -61,9 +61,9 @@ Although it's not a tourist destination, it's a very useful town and well worth 
               image: "/images/canet.jpg",
   imageAlt: "Oniria Aquarium",
   text: `
-Canet end Roussillion is a great day out for families. Has a fantastic aqaurium right on the beach, with easy parking. 
+Canet en Roussillion is a great day out for families. Has a fantastic aqaurium right on the beach, with easy parking. 
 
-There is a small funfair on the beach, and also shops and restaurants. The Beach is great for young children as it's calm. There is also a marina
+There is a small funfair on the beachfront, and also shops and restaurants. The Beach is great for young children as it's calm. There is also a marina.
 `
   },
 {

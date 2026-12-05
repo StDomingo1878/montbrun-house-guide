@@ -19,7 +19,7 @@ Please leave the house clean, wash and dry the towels and bedding, and change th
 - [ ] Windows and doors locked
 - [ ] Pool cover away
 - [ ] Lights off
-- [ ] Remove any perishables and turn the fridge to its lowest setting
+- [ ] Remove any perishables from the fridge
 - [ ] Bedding washed, dried and replaced
 - [ ] Towels washed, dried and replaced
 - [ ] Rubbish taken out
